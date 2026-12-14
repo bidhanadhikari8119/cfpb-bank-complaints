@@ -1,0 +1,13 @@
+# secrets
+.env
+
+# data (download it with src/data_pulling_api.py)
+*.parquet
+raw_parts/
+
+# environments and editors
+.venv/
+venv/
+.idea/
+.vscode/
+__pycache__/

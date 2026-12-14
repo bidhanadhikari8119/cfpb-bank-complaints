@@ -1,0 +1,47 @@
+{
+  "name": "Complaint Ops",
+  "dataColors": ["#1E3A5F", "#D1495B", "#8D99AE", "#EDAE49", "#00798C", "#30638E", "#6A4C93", "#2E933C"],
+  "background": "#FFFFFF",
+  "foreground": "#1F2937",
+  "tableAccent": "#1E3A5F",
+  "textClasses": {
+    "callout": {"fontFace": "Segoe UI Semibold", "fontSize": 30, "color": "#111827"},
+    "title": {"fontFace": "Segoe UI Semibold", "fontSize": 14, "color": "#111827"},
+    "header": {"fontFace": "Segoe UI Semibold", "fontSize": 12, "color": "#111827"},
+    "label": {"fontFace": "Segoe UI", "fontSize": 10, "color": "#4B5563"}
+  },
+  "visualStyles": {
+    "*": {
+      "*": {
+        "background": [{"show": true, "color": {"solid": {"color": "#FFFFFF"}}, "transparency": 0}],
+        "border": [{"show": true, "color": {"solid": {"color": "#E5E7EB"}}, "radius": 12}],
+        "dropShadow": [{"show": false}],
+        "padding": [{"top": 14, "bottom": 14, "left": 18, "right": 18}],
+        "title": [{"fontSize": 14, "fontFamily": "Segoe UI Semibold", "fontColor": {"solid": {"color": "#111827"}}}],
+        "subTitle": [{"fontSize": 10, "fontFamily": "Segoe UI", "fontColor": {"solid": {"color": "#6B7280"}}}],
+        "categoryAxis": [{"fontSize": 10, "labelColor": {"solid": {"color": "#4B5563"}}, "gridlineShow": false}],
+        "valueAxis": [{"fontSize": 9, "labelColor": {"solid": {"color": "#9CA3AF"}}, "gridlineColor": {"solid": {"color": "#F3F4F6"}}}],
+        "labels": [{"fontSize": 10, "color": {"solid": {"color": "#374151"}}}],
+        "legend": [{"fontSize": 10, "labelColor": {"solid": {"color": "#4B5563"}}}]
+      }
+    },
+    "page": {
+      "*": {
+        "background": [{"color": {"solid": {"color": "#F4F6F9"}}, "transparency": 0}],
+        "outspace": [{"color": {"solid": {"color": "#E9EDF2"}}, "transparency": 0}]
+      }
+    },
+    "textbox": {
+      "*": {
+        "background": [{"show": false}],
+        "border": [{"show": false}],
+        "padding": [{"top": 0, "bottom": 0, "left": 0, "right": 0}]
+      }
+    },
+    "lineChart": {
+      "*": {
+        "lineStyles": [{"strokeWidth": 2}]
+      }
+    }
+  }
+}
